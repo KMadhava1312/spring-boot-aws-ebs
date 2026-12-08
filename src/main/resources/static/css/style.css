@@ -1,0 +1,261 @@
+
+/* =========================
+   GENERAL
+========================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8fbf9;
+    color: #333;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.pharmacy-navbar {
+    background-color: #087f5b;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.brand-icon {
+    color: white;
+    margin-right: 8px;
+    font-size: 27px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+    background: linear-gradient(120deg, #e6f7ef, #c8f0dc);
+    padding: 85px 0;
+}
+
+.hero-section h1 {
+    color: #087f5b;
+    font-size: 45px;
+    font-weight: 600;
+}
+
+.hero-section p {
+    font-size: 19px;
+    margin: 20px 0;
+}
+
+.hero-image {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   SECTION TITLES
+========================= */
+
+.section-title {
+    text-align: center;
+    color: #087f5b;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* =========================
+   CATEGORIES
+========================= */
+
+.categories-section {
+    padding: 60px 0;
+    background-color: #f1faf5;
+}
+
+.category-card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.category-card h5 {
+    color: #087f5b;
+    font-weight: 600;
+}
+
+.category-card p {
+    color: #666;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-section {
+    padding: 55px 0;
+}
+
+.search-box {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* =========================
+   PRODUCTS
+========================= */
+
+.products-section {
+    padding: 60px 0;
+    background-color: white;
+}
+
+.medicine-card {
+    background: white;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+
+.medicine-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.product-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    background-color: #e8f5ee;
+}
+
+.medicine-card h5 {
+    color: #087f5b;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.product-category {
+    color: #777;
+    font-size: 14px;
+}
+
+.product-price {
+    font-size: 20px;
+    font-weight: 600;
+    color: #198754;
+}
+
+.medicine-card .btn {
+    margin-top: auto;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-section {
+    padding: 65px 0;
+    background-color: #e6f7ef;
+}
+
+.about-section h2,
+.contact-section h2 {
+    color: #087f5b;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-section {
+    padding: 55px 0;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer-section {
+    background-color: #087f5b;
+    color: white;
+    padding: 20px 0;
+}
+
+.footer-section p {
+    margin: 0;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 55px 0;
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+    .category-card img {
+        height: 180px;
+    }
+}
+
+/* Fixed Navigation Bar */
+
+.pharmacy-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1030;
+}
+
+/* Prevent content from hiding behind navbar */
+
+body {
+    padding-top: 84px;
+}
